@@ -1,0 +1,51 @@
+name: C360 Windows x64
+on:
+  workflow_dispatch:
+    inputs:
+      sdk_ref:
+        description: Official SDK tag or commit (3.8.x)
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  portable:
+    runs-on: windows-2022
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          architecture: x64
+      - name: Obtain SDK
+        shell: pwsh
+        env:
+          SDK_REF: ${{ inputs.sdk_ref }}
+        run: |
+          git clone --no-checkout https://github.com/steinbergmedia/vst3sdk.git "$env:RUNNER_TEMP/vst3sdk"
+          if ($LASTEXITCODE -ne 0) { throw "SDK clone failed" }
+          git -C "$env:RUNNER_TEMP/vst3sdk" checkout --detach "$env:SDK_REF"
+          if ($LASTEXITCODE -ne 0) { throw "SDK ref invalid" }
+          git -C "$env:RUNNER_TEMP/vst3sdk" submodule update --init --recursive
+          if ($LASTEXITCODE -ne 0) { throw 'SDK checkout failed' }
+          git -C "$env:RUNNER_TEMP/vst3sdk" rev-parse HEAD
+      - name: Build and package
+        shell: cmd
+        run: call build_portable_windows.bat "%RUNNER_TEMP%\vst3sdk"
+      - name: Verify frozen application
+        shell: pwsh
+        run: |
+          $exe = 'dist/CUMBIA360Studio/CUMBIA360Studio.exe'
+          python release_check.py dist/CUMBIA360Studio --execute | Tee-Object -FilePath VALIDATION.json
+          if ($LASTEXITCODE -ne 0) { throw 'Frozen validation failed' }
+          Compress-Archive -Path dist/CUMBIA360Studio -DestinationPath CUMBIA360Studio-v0.11.4c-win-x64.zip
+          Get-FileHash CUMBIA360Studio-v0.11.4c-win-x64.zip -Algorithm SHA256 | Format-List | Out-File SHA256.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: C360-v0.11.4c-win-x64
+          path: |
+            CUMBIA360Studio-v0.11.4c-win-x64.zip
+            SHA256.txt
+            VALIDATION.json
+          if-no-files-found: error
