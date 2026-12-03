@@ -1,0 +1,9 @@
+Linux / Python + Node regression, 2026-12-03
+PASS: SF2, SFZ, DSPRESET, DSLIBRARY synthetic fixtures.
+PASS: NKM template, synthetic audio; NKB untested.
+PASS: real NKI conversions Banjo 81142, Harmonica 71004, Fantasy 71444, Trompeta 81408 data bytes.
+PASS: real HTTP batch of 3 NKI, twice, 3 unique records. Initial Node fetch failure resolved by explicit Connection: close in test; server now also explicitly closes response connection.
+PASS: portable formats, corruption rollback, legacy migration, metadata roundtrip, exact dedup, bank protection.
+PASS: CRC rejection under python -O; JS mock MIDI transfer of 4 existing instruments, occupied slot guard.
+PASS: Python compilation, JS syntax.
+Not tested: Windows, actual browser UI, hardware, listening, NKB, large-scale batch. No firmware changes.

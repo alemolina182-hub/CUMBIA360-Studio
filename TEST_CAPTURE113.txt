@@ -1,0 +1,24 @@
+test_capture_export_resume (test_plugin_capture113.Capture.test_capture_export_resume) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.296s
+
+OK
+47151 [60, 66, 72]
+Export {'velocity': 100, 'group': 'AutoSampler', 'bytes': 47151, 'zones': [{'root': 60, 'low': 0, 'high': 63, 'frames': 31433, 'loop_start': 26184, 'loop_end': 27695, 'mode': 2, 'source': 'n060_v100.wav', 'reason': 'periodic sustain', 'period_frames': 252, 'correlation': 0.8468376214528377, 'match_error': 0.24321109877476446, 'pcm_seam': 1.6408944488883268, 'truncated': False, 'adpcm_rmse': 2202.313001876658, 'adpcm_snr_db': 6.330322984705608, 'adpcm_seam': 2.1325121874692985}, {'root': 66, 'low': 64, 'high': 69, 'frames': 31433, 'loop_start': 10756, 'loop_end': 12366, 'mode': 2, 'source': 'n066_v100.wav', 'reason': 'periodic sustain', 'period_frames': 179, 'correlation': 0.7984667918853263, 'match_error': 0.4608892026547069, 'pcm_seam': 1.1133979410012893, 'truncated': False, 'adpcm_rmse': 2078.6794135424793, 'adpcm_snr_db': 6.756212298082845, 'adpcm_seam': 0.9330101781105524}, {'root': 72, 'low': 70, 'high': 127, 'frames': 31433, 'loop_start': 9604, 'loop_end': 11241, 'mode': 2, 'source': 'n072_v100.wav', 'reason': 'periodic sustain', 'period_frames': 126, 'correlation': 0.9189087303890678, 'match_error': 0.35005959263491104, 'pcm_seam': 0.06798763877476345, 'truncated': False, 'adpcm_rmse': 1743.4251924256234, 'adpcm_snr_db': 8.067460622211373, 'adpcm_seam': 0.05384642837893156}], 'name': 'JX10', 'articulation': 'normal', 'target_velocity': 100, 'selection': 'nearest', 'spectral_distances': [], 'selected_velocity': 100, 'family': 'Otros', 'capacity_bytes': 81408, 'utilization_pct': 57.91936910377358, 'loop_count': 3}
+test_render (test_plugin111.RealPlugin.test_render) ... ok
+test_unlisted (test_plugin111.RealPlugin.test_unlisted) ... ok
+test_edit (test_editor112b.Editor.test_edit) ... ok
+test_roundtrip (test_state112.State.test_roundtrip) ... ok
+test_layers_resume_export (test_offline.OfflineTest.test_layers_resume_export) ... ok
+test_unsupported (test_offline.OfflineTest.test_unsupported) ... ok
+test_export (test_smart108.Smart108.test_export) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.349s
+
+OK
+Original RMS 0.104724593299 Edited RMS 0.0158157638421
+11228 [60, 66]
+11228 [60, 66]
+JS syntax PASS

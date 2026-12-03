@@ -1,0 +1,5 @@
+# v0.11.3 — VST3 Offline AutoSampler
+
+Compile the native SDK host using build_sdk_windows.bat and the complete SDK. Start Studio, scan and select a plugin in VST3 Host, save its state or import a compatible VSTPRESET. In Preset Manager select VST3 real, scan, choose the class and preset, configure the capture profile and session, and generate multisamples. Then optimize/export the completed session. Reference mode remains separate.
+
+Each note starts a fresh native process with the same frozen preset. Resume checks the preset and host hashes, plugin path/CID, capture settings and individual WAV hashes. Plugin binary and external sample libraries are not fingerprinted. Cancellation is checked between renders (native timeout 60 seconds). Non-neutral expression with unmapped controls is rejected conservatively. Output is mono PCM16; L91 export selects one velocity/articulation layer. No live audio or persistent plugin instance during sampling. Kontakt compatibility and Windows remain untested; tested with mda JX10 on Linux. Plugin loading per note may be slow for large libraries. No SDK or binaries included in source ZIP.

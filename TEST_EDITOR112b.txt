@@ -1,0 +1,27 @@
+[ 94%] Building CXX object CMakeFiles/c360_native.dir/main.cpp.o
+[100%] Building CXX object CMakeFiles/c360_native.dir/tmp/c360sdk/VST_SDK/vst3sdk/public.sdk/source/common/memorystream.cpp.o
+[100%] Building CXX object CMakeFiles/c360_native.dir/sdk_adapter.cpp.o
+[100%] Linking CXX executable c360_native
+[100%] Built target c360_native
+test_edit (test_editor112b.Editor.test_edit) ... ok
+test_roundtrip (test_state112.State.test_roundtrip) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.102s
+
+OK
+Original RMS 0.104724593299 Edited RMS 0.0158157638421
+Internal ctest changing into directory: /mnt/data/C360_Editor_v112b/native/build-sdk
+Test project /mnt/data/C360_Editor_v112b/native/build-sdk
+    Start 1: protocol
+1/4 Test #1: protocol .........................   Passed    0.00 sec
+    Start 2: lifecycle_mock
+2/4 Test #2: lifecycle_mock ...................   Passed    0.00 sec
+    Start 3: midi_schedule
+3/4 Test #3: midi_schedule ....................   Passed    0.00 sec
+    Start 4: reference_render
+4/4 Test #4: reference_render .................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   0.01 sec

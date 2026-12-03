@@ -1,0 +1,23 @@
+test_reject_missing_sdk (test_packaging114b.Packaging.test_reject_missing_sdk) ... ok
+test_source_smoke (test_packaging114b.Packaging.test_source_smoke) ... 127.0.0.1 - - [03/Dec/2026 21:15:45] "GET / HTTP/1.1" 200 -
+ok
+test_roundtrip (test_bank.LegacyFixtureTest.test_roundtrip) ... ok
+test_roundtrip (test_portable.LegacyFixtureTest.test_roundtrip) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.580s
+
+OK
+PASS: synthetic SF2 preset, global velocity, PCM, loop, CRC, ADPCM
+PASS: SFZ FLAC, velocity, note names, DSPRESET WAV, DSLIBRARY ZIP, loops, CRC, traversal rejection
+{"status": "PASS", "sdk": "SDK", "ui": "HTTP", "dependencies": "imported"}
+PASS: 4 imports, persistence, bank assignment, retrieval, deletion protection and deletion
+inst roundtrip PASS
+inst collision PASS
+bank roundtrip PASS
+bank collision PASS
+lib roundtrip PASS
+lib collision PASS
+corruption / atomicity PASS
+Windows CI workflow YAML parsed locally. Python compileall passed.
+Full dependency smoke test blocked by missing sounddevice in Linux; source smoke substitutes hardware modules. Windows runner not executed; no EXE produced.
