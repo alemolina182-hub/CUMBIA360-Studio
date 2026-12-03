@@ -1,0 +1,33 @@
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /mnt/data/C360_Native_v102/native/build
+[ 50%] Building CXX object CMakeFiles/c360_native.dir/main.cpp.o
+[100%] Linking CXX executable c360_native
+[100%] Built target c360_native
+Internal ctest changing into directory: /mnt/data/C360_Native_v102/native/build
+Test project /mnt/data/C360_Native_v102/native/build
+    Start 1: protocol
+1/1 Test #1: protocol .........................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.00 sec
+...................................
+----------------------------------------------------------------------
+Ran 35 tests in 0.918s
+
+OK
+11026 [60, 66]
+11025 [57]
+81408 [60, 66]
+81408 [60, 66]
+11026 [60, 66]
+
+SDK download unavailable (DNS); SDK adapter and Windows build not tested.
+JavaScript syntax check passed.

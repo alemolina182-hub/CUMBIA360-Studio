@@ -1,0 +1,10 @@
+inst roundtrip PASS
+inst collision PASS
+bank roundtrip PASS
+bank collision PASS
+lib roundtrip PASS
+lib collision PASS
+corruption / atomicity PASS
+PASS: 4 imports, persistence, bank assignment, retrieval, deletion protection and deletion
+PASS batch continuation, multiple presets, cancellation
+JS syntax PASS

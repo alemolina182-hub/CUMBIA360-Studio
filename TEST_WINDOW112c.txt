@@ -1,0 +1,125 @@
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- The C compiler identification is GNU 14.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Could NOT find LIBJACK (missing: LIBJACK_LIBRARIES LIBJACK_INCLUDE_DIR) 
+-- Performing Test SMTG_USE_STDATOMIC_H
+-- Performing Test SMTG_USE_STDATOMIC_H - Failed
+-- Configuring done (0.4s)
+-- Generating done (0.1s)
+-- Build files have been written to: /mnt/data/C360_Window_v112c/native/build-sdk
+[  0%] Building CXX object sdk/CMakeFiles/base.dir/base/source/baseiids.cpp.o
+[  2%] Building CXX object CMakeFiles/test_midi.dir/test_midi.cpp.o
+[  5%] Building CXX object CMakeFiles/test_lifecycle.dir/test_lifecycle.cpp.o
+[  7%] Building CXX object sdk/CMakeFiles/base.dir/base/source/fbuffer.cpp.o
+[ 10%] Building CXX object sdk/CMakeFiles/pluginterfaces.dir/pluginterfaces/base/funknown.cpp.o
+[ 13%] Building CXX object sdk/CMakeFiles/pluginterfaces.dir/pluginterfaces/base/coreiids.cpp.o
+[ 15%] Building CXX object sdk/CMakeFiles/pluginterfaces.dir/pluginterfaces/base/conststringtable.cpp.o
+[ 15%] Building CXX object CMakeFiles/test_render.dir/test_render.cpp.o
+[ 18%] Building CXX object sdk/CMakeFiles/pluginterfaces.dir/pluginterfaces/base/ustring.cpp.o
+[ 21%] Building CXX object sdk/CMakeFiles/base.dir/base/source/fdebug.cpp.o
+[ 23%] Building CXX object sdk/CMakeFiles/base.dir/base/source/fobject.cpp.o
+[ 26%] Building CXX object sdk/CMakeFiles/base.dir/base/source/fdynlib.cpp.o
+[ 28%] Linking CXX executable test_lifecycle
+[ 28%] Built target test_lifecycle
+[ 28%] Building CXX object sdk/CMakeFiles/base.dir/base/source/fstreamer.cpp.o
+[ 31%] Building CXX object sdk/CMakeFiles/base.dir/base/source/timer.cpp.o
+[ 34%] Building CXX object sdk/CMakeFiles/base.dir/base/source/fstring.cpp.o
+[ 36%] Building CXX object sdk/CMakeFiles/base.dir/base/source/updatehandler.cpp.o
+[ 36%] Linking CXX static library ../lib/Release/libpluginterfaces.a
+[ 36%] Built target pluginterfaces
+[ 39%] Building CXX object sdk/CMakeFiles/base.dir/base/thread/source/fcondition.cpp.o
+[ 39%] Building CXX object sdk/CMakeFiles/base.dir/base/thread/source/flock.cpp.o
+[ 42%] Linking CXX executable test_midi
+[ 42%] Built target test_midi
+[ 44%] Linking CXX executable test_render
+[ 44%] Built target test_render
+[ 47%] Linking CXX static library ../lib/Release/libbase.a
+[ 47%] Built target base
+[ 52%] Building CXX object sdk/CMakeFiles/sdk_common.dir/public.sdk/source/common/threadchecker_linux.cpp.o
+[ 52%] Building CXX object sdk/CMakeFiles/sdk_common.dir/public.sdk/source/common/commonstringconvert.cpp.o
+[ 52%] Building CXX object sdk/CMakeFiles/sdk_common.dir/public.sdk/source/common/systemclipboard_linux.cpp.o
+[ 55%] Building CXX object sdk/CMakeFiles/sdk_common.dir/public.sdk/source/common/commoniids.cpp.o
+[ 57%] Building CXX object sdk/CMakeFiles/sdk_common.dir/public.sdk/source/common/openurl.cpp.o
+[ 60%] Building CXX object sdk/CMakeFiles/sdk_common.dir/public.sdk/source/common/systemclipboard_win32.cpp.o
+[ 63%] Building CXX object sdk/CMakeFiles/sdk_common.dir/public.sdk/source/common/threadchecker_win32.cpp.o
+[ 65%] Building CXX object sdk/CMakeFiles/sdk_common.dir/public.sdk/source/common/readfile.cpp.o
+[ 65%] Building CXX object sdk/CMakeFiles/sdk_common.dir/public.sdk/source/vst/vstpresetfile.cpp.o
+[ 68%] Linking CXX static library ../lib/Release/libsdk_common.a
+[ 68%] Built target sdk_common
+[ 71%] Building CXX object sdk/CMakeFiles/sdk_hosting.dir/public.sdk/source/vst/hosting/connectionproxy.cpp.o
+[ 73%] Building CXX object sdk/CMakeFiles/sdk_hosting.dir/public.sdk/source/vst/hosting/eventlist.cpp.o
+[ 76%] Building CXX object sdk/CMakeFiles/sdk_hosting.dir/public.sdk/source/vst/hosting/processdata.cpp.o
+[ 78%] Building CXX object sdk/CMakeFiles/sdk_hosting.dir/public.sdk/source/vst/hosting/hostclasses.cpp.o
+[ 78%] Building CXX object sdk/CMakeFiles/sdk_hosting.dir/public.sdk/source/vst/hosting/module.cpp.o
+[ 84%] Building CXX object sdk/CMakeFiles/sdk_hosting.dir/public.sdk/source/vst/hosting/pluginterfacesupport.cpp.o
+[ 81%] Building CXX object sdk/CMakeFiles/sdk_hosting.dir/public.sdk/source/vst/hosting/parameterchanges.cpp.o
+[ 86%] Building CXX object sdk/CMakeFiles/sdk_hosting.dir/public.sdk/source/vst/utility/stringconvert.cpp.o
+[ 89%] Building CXX object sdk/CMakeFiles/sdk_hosting.dir/public.sdk/source/vst/vstinitiids.cpp.o
+[ 89%] Linking CXX static library ../lib/Release/libsdk_hosting.a
+[ 89%] Built target sdk_hosting
+[ 94%] Building CXX object CMakeFiles/c360_native.dir/main.cpp.o
+[ 94%] Building CXX object CMakeFiles/c360_native.dir/sdk_adapter.cpp.o
+[100%] Building CXX object CMakeFiles/c360_native.dir/tmp/c360sdk/VST_SDK/vst3sdk/public.sdk/source/vst/hosting/module_linux.cpp.o
+[100%] Building CXX object CMakeFiles/c360_native.dir/tmp/c360sdk/VST_SDK/vst3sdk/public.sdk/source/common/memorystream.cpp.o
+[100%] Linking CXX executable c360_native
+[100%] Built target c360_native
+Internal ctest changing into directory: /mnt/data/C360_Window_v112c/native/build-sdk
+Test project /mnt/data/C360_Window_v112c/native/build-sdk
+    Start 1: protocol
+1/4 Test #1: protocol .........................   Passed    0.00 sec
+    Start 2: lifecycle_mock
+2/4 Test #2: lifecycle_mock ...................   Passed    0.00 sec
+    Start 3: midi_schedule
+3/4 Test #3: midi_schedule ....................   Passed    0.00 sec
+    Start 4: reference_render
+4/4 Test #4: reference_render .................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   0.01 sec
+[  5%] Built target test_midi
+[ 10%] Built target test_lifecycle
+[ 21%] Built target pluginterfaces
+[ 23%] Built target test_render
+[ 47%] Built target base
+[ 68%] Built target sdk_common
+[ 89%] Built target sdk_hosting
+[ 92%] Building CXX object CMakeFiles/c360_native.dir/sdk_adapter.cpp.o
+[ 92%] Linking CXX executable c360_native
+[100%] Built target c360_native
+Internal ctest changing into directory: /mnt/data/C360_Window_v112c/native/build-sdk
+Test project /mnt/data/C360_Window_v112c/native/build-sdk
+    Start 1: protocol
+1/4 Test #1: protocol .........................   Passed    0.00 sec
+    Start 2: lifecycle_mock
+2/4 Test #2: lifecycle_mock ...................   Passed    0.00 sec
+    Start 3: midi_schedule
+3/4 Test #3: midi_schedule ....................   Passed    0.00 sec
+    Start 4: reference_render
+4/4 Test #4: reference_render .................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   0.01 sec
+test_unsupported_platform_no_preset (test_window112c.Window.test_unsupported_platform_no_preset) ... ok
+test_edit (test_editor112b.Editor.test_edit) ... ok
+test_roundtrip (test_state112.State.test_roundtrip) ... ok
+test_render (test_plugin111.RealPlugin.test_render) ... ok
+test_unlisted (test_plugin111.RealPlugin.test_unlisted) ... ok
+test_plugin (test_sdk_real.RealSDK.test_plugin) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.098s
+
+OK
+Original RMS 0.104724593299 Edited RMS 0.0158157638421
+JS syntax PASS

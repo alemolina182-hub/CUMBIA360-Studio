@@ -1,0 +1,8 @@
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.307s
+
+OK
+66150 [40, 48, 58, 68, 80, 92]
+PASS: synthetic SF2 preset, global velocity, PCM, loop, CRC, ADPCM
+PASS: SFZ FLAC, velocity, note names, DSPRESET WAV, DSLIBRARY ZIP, loops, CRC, traversal rejection

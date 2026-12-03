@@ -1,0 +1,13 @@
+Banjo embedded
+Banjo.nki 81142 [48, 53, 59, 64, 69, 74, 79, 84]
+Banjo PASS 81142
+Harmonica embedded
+Harmonica.nki 71004 [48, 53, 59, 64, 69, 74, 79, 84]
+Harmonica PASS 71004
+Fantasy embedded
+Fantasy.nki 71444 [48, 53, 59, 64, 69, 74, 79, 84]
+Fantasy PASS 71444
+TROMPETA 2 external
+35 zones; 35 WAV files
+81408 [54, 60, 67, 73, 79, 84]
+TROMPETA 2 PASS 81408

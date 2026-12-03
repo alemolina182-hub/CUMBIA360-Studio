@@ -1,0 +1,66 @@
+test_capture_compare_export_resume (test_articulation.TestLayers.test_capture_compare_export_resume) ... ok
+test_controls_cleanup (test_articulation.TestLayers.test_controls_cleanup) ... ok
+test_incomplete (test_articulation.TestLayers.test_incomplete) ... ok
+test_invalid (test_articulation.TestLayers.test_invalid) ... ok
+test_errors (test_audio_capture.Test.test_errors) ... ok
+test_limit (test_audio_capture.Test.test_limit) ... ok
+test_pcm (test_audio_capture.Test.test_pcm) ... ok
+test_binary (test_autoloop.TestLoop.test_binary) ... ok
+test_oneshot (test_autoloop.TestLoop.test_oneshot) ... ok
+test_percussion (test_autoloop.TestLoop.test_percussion) ... ok
+test_short (test_autoloop.TestLoop.test_short) ... ok
+test_sustain (test_autoloop.TestLoop.test_sustain) ... ok
+test_interrupt (test_autosampler.Test.test_interrupt) ... ok
+test_invalid (test_autosampler.Test.test_invalid) ... ok
+test_schedule (test_autosampler.Test.test_schedule) ... ok
+test_jobs (test_gui_api.GuiTest.test_jobs) ... ok
+test_layers (test_gui_api.GuiTest.test_layers) ... ok
+test_paths (test_gui_api.GuiTest.test_paths) ... ok
+test_export (test_integration087.TestExport.test_export) ... ok
+test_invalid (test_multi.Test.test_invalid) ... ok
+test_template (test_multi.Test.test_template) ... ok
+test_incomplete (test_multisampling.Test.test_incomplete) ... ok
+test_retry_resume_mapping (test_multisampling.Test.test_retry_resume_mapping) ... ok
+test_corruption_resume_export (test_regression089.Regression.test_corruption_resume_export) ... ok
+test_padding (test_trimming.TestTrim.test_padding) ... ok
+test_session (test_trimming.TestTrim.test_session) ... ok
+test_silence (test_trimming.TestTrim.test_silence) ... ok
+test_slow_attack (test_trimming.TestTrim.test_slow_attack) ... ok
+test_sustain (test_trimming.TestTrim.test_sustain) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 1.244s
+
+OK
+PASS: 4 imports, persistence, bank assignment, retrieval, deletion protection and deletion
+PASS legacy migration, exact dedup, metadata roundtrip, bank preservation, CRC
+PASS: SFZ FLAC, velocity, note names, DSPRESET WAV, DSLIBRARY ZIP, loops, CRC, traversal rejection
+inst roundtrip PASS
+inst collision PASS
+bank roundtrip PASS
+bank collision PASS
+lib roundtrip PASS
+lib collision PASS
+corruption / atomicity PASS
+PASS: synthetic SF2 preset, global velocity, PCM, loop, CRC, ADPCM
+11026 [60, 66]
+11025 [57]
+81408 [60, 66]
+81408 [60, 66]
+66150 [40, 48, 58, 68, 80, 92]
+11026 [60, 66]
+Banjo embedded
+Banjo.nki 81142 [48, 53, 59, 64, 69, 74, 79, 84]
+Banjo PASS 81142
+Harmonica embedded
+Harmonica.nki 71004 [48, 53, 59, 64, 69, 74, 79, 84]
+Harmonica PASS 71004
+Fantasy embedded
+Fantasy.nki 71444 [48, 53, 59, 64, 69, 74, 79, 84]
+Fantasy PASS 71444
+TROMPETA 2 external
+35 zones; 35 WAV files
+81408 [54, 60, 67, 73, 79, 84]
+TROMPETA 2 PASS 81408
+PASS batch continuation, multiple presets, cancellation
+Python compileall and JS syntax PASS

@@ -1,0 +1,21 @@
+test_roundtrip (test_bank.LegacyFixtureTest.test_roundtrip) ... ok
+test_roundtrip (test_portable.LegacyFixtureTest.test_roundtrip) ... ok
+test_bundle_and_file (test_vstscan.Scanner.test_bundle_and_file) ... ok
+test_invalid_metadata (test_vstscan.Scanner.test_invalid_metadata) ... ok
+test_missing (test_vstscan.Scanner.test_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.053s
+
+OK
+PASS: 4 imports, persistence, bank assignment, retrieval, deletion protection and deletion
+inst roundtrip PASS
+inst collision PASS
+bank roundtrip PASS
+bank collision PASS
+lib roundtrip PASS
+lib collision PASS
+corruption / atomicity PASS
+
+Python syntax: PASS
+Windows build: NOT RUN (Linux environment, no Windows compiler or Wine)

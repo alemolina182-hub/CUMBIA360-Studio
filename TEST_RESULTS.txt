@@ -1,0 +1,4 @@
+BANJO decode, CRC, mock transfer, occupied-slot guard PASS
+HARMONIC decode, CRC, mock transfer, occupied-slot guard PASS
+FANTASY decode, CRC, mock transfer, occupied-slot guard PASS
+TROMPETA decode, CRC, mock transfer, occupied-slot guard PASS

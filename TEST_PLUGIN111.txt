@@ -1,0 +1,34 @@
+SDK 3.8.1 Linux Release; mda SDK validator (plugin only): 1598 passed, 0 failed
+[ 92%] Building CXX object CMakeFiles/c360_native.dir/tmp/c360sdk/VST_SDK/vst3sdk/public.sdk/source/vst/hosting/module_linux.cpp.o
+[ 94%] Building CXX object CMakeFiles/c360_native.dir/sdk_adapter.cpp.o
+[ 97%] Building CXX object CMakeFiles/c360_native.dir/main.cpp.o
+[100%] Linking CXX executable c360_native
+[100%] Built target c360_native
+Internal ctest changing into directory: /mnt/data/C360_Processing_v111/native/build-sdk
+Test project /mnt/data/C360_Processing_v111/native/build-sdk
+    Start 1: protocol
+1/4 Test #1: protocol .........................   Passed    0.00 sec
+    Start 2: lifecycle_mock
+2/4 Test #2: lifecycle_mock ...................   Passed    0.00 sec
+    Start 3: midi_schedule
+3/4 Test #3: midi_schedule ....................   Passed    0.00 sec
+    Start 4: reference_render
+4/4 Test #4: reference_render .................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   0.01 sec
+test_render (test_plugin111.RealPlugin.test_render) ... ok
+test_unlisted (test_plugin111.RealPlugin.test_unlisted) ... ok
+test_expression (test_render_audio.RenderTest.test_expression) ... ok
+test_invalid (test_render_audio.RenderTest.test_invalid) ... ok
+test_wav (test_render_audio.RenderTest.test_wav) ... ok
+test_native (test_midi_events.MidiTests.test_native) ... ok
+test_overlap (test_midi_events.MidiTests.test_overlap) ... ok
+test_timeline (test_midi_events.MidiTests.test_timeline) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.031s
+
+OK
+JS syntax PASS

@@ -1,0 +1,25 @@
+test_roundtrip (test_state112.State.test_roundtrip) ... ok
+test_render (test_plugin111.RealPlugin.test_render) ... ok
+test_unlisted (test_plugin111.RealPlugin.test_unlisted) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.042s
+
+OK
+Internal ctest changing into directory: /mnt/data/C360_State_v112/native/build-sdk
+Test project /mnt/data/C360_State_v112/native/build-sdk
+    Start 1: protocol
+1/4 Test #1: protocol .........................   Passed    0.00 sec
+    Start 2: lifecycle_mock
+2/4 Test #2: lifecycle_mock ...................   Passed    0.00 sec
+    Start 3: midi_schedule
+3/4 Test #3: midi_schedule ....................   Passed    0.00 sec
+    Start 4: reference_render
+4/4 Test #4: reference_render .................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   0.01 sec
+
+SDK build: PASS (Linux, 3.8.1). Initial MemoryStream linker error fixed by adding SDK memorystream.cpp.
+JS syntax and selected Python compileall: PASS.

@@ -1,0 +1,57 @@
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /mnt/data/C360_Presets_v107/native/build
+[ 12%] Building CXX object CMakeFiles/test_midi.dir/test_midi.cpp.o
+[ 25%] Building CXX object CMakeFiles/c360_native.dir/main.cpp.o
+[ 37%] Building CXX object CMakeFiles/test_render.dir/test_render.cpp.o
+[ 50%] Building CXX object CMakeFiles/test_lifecycle.dir/test_lifecycle.cpp.o
+[ 62%] Linking CXX executable test_lifecycle
+[ 62%] Built target test_lifecycle
+[ 75%] Linking CXX executable test_midi
+[ 75%] Built target test_midi
+[ 87%] Linking CXX executable test_render
+[100%] Linking CXX executable c360_native
+[100%] Built target test_render
+[100%] Built target c360_native
+Internal ctest changing into directory: /mnt/data/C360_Presets_v107/native/build
+Test project /mnt/data/C360_Presets_v107/native/build
+    Start 1: protocol
+1/4 Test #1: protocol .........................   Passed    0.00 sec
+    Start 2: lifecycle_mock
+2/4 Test #2: lifecycle_mock ...................   Passed    0.00 sec
+    Start 3: midi_schedule
+3/4 Test #3: midi_schedule ....................   Passed    0.00 sec
+    Start 4: reference_render
+4/4 Test #4: reference_render .................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   0.01 sec
+test_invalid (test_presets.Presets.test_invalid) ... ok
+test_offline_job (test_presets.Presets.test_offline_job) ... ok
+test_preset (test_presets.Presets.test_preset) ... ok
+test_storage (test_presets.Presets.test_storage) ... ok
+test_layers_resume_export (test_offline.OfflineTest.test_layers_resume_export) ... ok
+test_unsupported (test_offline.OfflineTest.test_unsupported) ... ok
+test_expression (test_render_audio.RenderTest.test_expression) ... ok
+test_invalid (test_render_audio.RenderTest.test_invalid) ... ok
+test_wav (test_render_audio.RenderTest.test_wav) ... ok
+test_native (test_midi_events.MidiTests.test_native) ... ok
+test_overlap (test_midi_events.MidiTests.test_overlap) ... ok
+test_timeline (test_midi_events.MidiTests.test_timeline) ... ok
+test_jobs (test_gui_api.GuiTest.test_jobs) ... ok
+test_layers (test_gui_api.GuiTest.test_layers) ... ok
+test_paths (test_gui_api.GuiTest.test_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.223s
+
+OK
+11228 [60, 66]
+Syntax PASS
