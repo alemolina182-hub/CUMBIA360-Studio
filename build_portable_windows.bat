@@ -9,6 +9,10 @@ if errorlevel 1 exit /b 1
 call .packvenv\Scripts\activate.bat
 python -m pip install -r requirements.txt -r requirements-autosampler.txt pyinstaller==6.11.1
 if errorlevel 1 exit /b 1
+python -m pip freeze > BUILD_DEPENDENCIES.txt
+if errorlevel 1 exit /b 1
+python sync_version.py
+if errorlevel 1 exit /b 1
 python -m PyInstaller --noconfirm --clean c360.spec
 if errorlevel 1 exit /b 1
 dist\CUMBIA360Studio\_internal\native\c360_native.exe --status | findstr /R /C:"SDK$"

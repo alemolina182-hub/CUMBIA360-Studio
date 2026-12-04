@@ -1,6 +1,7 @@
 """Desktop entry point, also supports isolated archive extraction in frozen builds."""
 import sys, threading, webbrowser, os
 from pathlib import Path
+from studio_version import VERSION
 
 def self_test():
     import json, urllib.request
@@ -31,7 +32,7 @@ def main():
     from server import Handler, ThreadingHTTPServer
     import tkinter as tk
     from tkinter import messagebox
-    root=tk.Tk(); root.title('CUMBIA 360 Studio v0.12.0-dev'); root.geometry('420x220')
+    root=tk.Tk(); root.title('CUMBIA 360 Studio '+VERSION); root.geometry('420x220')
     try: server=ThreadingHTTPServer(('127.0.0.1',8765),Handler)
     except OSError as e:
         messagebox.showerror('CUMBIA 360 Studio',f'No se pudo iniciar: {e}'); root.destroy(); return
