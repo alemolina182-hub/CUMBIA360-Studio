@@ -1,0 +1,61 @@
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.028s
+
+OK
+.127.0.0.1 - - [04/Dec/2026 16:20:16] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:16] "GET /editor.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:16] "GET /autosampler.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:16] "GET /vst3.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:16] "GET /presets.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:16] "GET /drum_web/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:16] "GET /studio.css HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:16] "GET /drum_web/studio.css HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:16] "GET /drum_web/sw.js HTTP/1.1" 200 -
+..
+----------------------------------------------------------------------
+Ran 3 tests in 0.534s
+
+OK
+..127.0.0.1 - - [04/Dec/2026 16:20:18] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:18] "GET /drum_web/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:18] "GET /drum_web/core.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:18] "GET /drum_web/worker.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:18] "GET /drum_web/portable.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:18] "GET /drum_web/sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:18] "GET /drum_web/manifest.webmanifest HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:18] "GET /drum_web/icon192.png HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:18] "GET /drum_web/icon512.png HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:18] "GET /vst3.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:18] "GET /autosampler.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:20:18] "GET /editor.html HTTP/1.1" 200 -
+.
+----------------------------------------------------------------------
+Ran 3 tests in 2.509s
+
+OK
+test.mjs exit=0
+PASS batch continuation, multiple presets, cancellation
+test_batch.mjs exit=0
+Editor: loop, predictor, rename, immutable original, invalid input PASS
+test_editor.mjs exit=0
+Preferences and crossfade PASS
+test_polish.mjs exit=0
+PASS 22050 PCM max error 0 header/data/decoded identical
+PASS 44100 PCM max error 0 header/data/decoded identical
+PASS 48000 PCM max error 0 header/data/decoded identical
+PASS 96000 PCM max error 0 header/data/decoded identical
+PASS invalid WAV, capacity, CRC32
+test.mjs exit=0
+PASS 16 zones, limit, edit, CRC, portable roundtrip, PCM/ADPCM preview, waveform 17545 bytes
+PASS Python deflated project read
+test_full.mjs exit=0
+PASS undo/redo, invalid index/edit, branch invalidation, truncated WAV
+test_hardening.mjs exit=0
+PASS stereo PCM 8
+PASS stereo PCM 16
+PASS stereo PCM 24
+PASS stereo PCM 32
+PASS exact capacity and overflow; encode ms 17.54
+PASS viewport cache and history {"historyBytes":26504,"undo":100,"redo":0}
+test_performance.mjs exit=0

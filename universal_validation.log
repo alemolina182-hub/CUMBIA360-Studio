@@ -1,0 +1,28 @@
+....127.0.0.1 - - [04/Dec/2026 16:26:51] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:51] "GET /editor.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:51] "GET /autosampler.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:51] "GET /vst3.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:51] "GET /presets.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:51] "GET /drum_web/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:51] "GET /universal.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:51] "GET /studio.css HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:51] "GET /drum_web/studio.css HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:51] "GET /drum_web/sw.js HTTP/1.1" 200 -
+....127.0.0.1 - - [04/Dec/2026 16:26:54] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:54] "GET /drum_web/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:54] "GET /drum_web/core.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:54] "GET /drum_web/worker.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:54] "GET /drum_web/portable.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:54] "GET /drum_web/sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:54] "GET /drum_web/manifest.webmanifest HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:54] "GET /drum_web/icon192.png HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:54] "GET /drum_web/icon512.png HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:54] "GET /vst3.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:54] "GET /autosampler.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:26:54] "GET /editor.html HTTP/1.1" 200 -
+.
+----------------------------------------------------------------------
+Ran 9 tests in 4.730s
+
+OK
+PASS JavaScript syntax

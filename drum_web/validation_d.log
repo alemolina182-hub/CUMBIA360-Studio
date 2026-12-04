@@ -1,0 +1,14 @@
+PASS 22050 PCM max error 0 header/data/decoded identical
+PASS 44100 PCM max error 0 header/data/decoded identical
+PASS 48000 PCM max error 0 header/data/decoded identical
+PASS 96000 PCM max error 0 header/data/decoded identical
+PASS invalid WAV, capacity, CRC32
+PASS 16 zones, limit, edit, CRC, portable roundtrip, PCM/ADPCM preview, waveform 17545 bytes
+PASS Python deflated project read
+PASS undo/redo, invalid index/edit, branch invalidation, truncated WAV
+PASS stereo PCM 8
+PASS stereo PCM 16
+PASS stereo PCM 24
+PASS stereo PCM 32
+PASS exact capacity and overflow; encode ms 21.24
+PASS viewport cache and history {"historyBytes":26504,"undo":100,"redo":0}

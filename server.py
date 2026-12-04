@@ -59,10 +59,16 @@ class Handler(SimpleHTTPRequestHandler):
     def __init__(self,*a,**kw): super().__init__(*a,directory=str(ROOT),**kw)
     def do_POST(self):
         try:
-            if self.path not in ('/api/workbench','/api/bank','/api/autosampler','/api/vst3','/api/presets') or self.headers.get('X-C360')!='local' or self.headers.get('Origin') not in ('http://localhost:8765','http://127.0.0.1:8765'): raise ValueError('Solicitud no autorizada')
+            if self.path not in ('/api/workbench','/api/bank','/api/autosampler','/api/vst3','/api/presets','/api/drum_pipeline','/api/universal_bank') or self.headers.get('X-C360')!='local' or self.headers.get('Origin') not in ('http://localhost:8765','http://127.0.0.1:8765'): raise ValueError('Solicitud no autorizada')
             n=int(self.headers['Content-Length']);
             if not 0<n<=200*1024*1024: raise ValueError('Tamaño máximo 200 MiB')
             req=json.loads(self.rfile.read(n))
+            if self.path=='/api/universal_bank':
+                from universal_bank import api
+                self.reply(200,api(req));return
+            if self.path=='/api/drum_pipeline':
+                from drum_pipeline import api
+                self.reply(200,api(req));return
             if self.path=='/api/presets':
                 from preset_manager import api
                 self.reply(200,api(req));return

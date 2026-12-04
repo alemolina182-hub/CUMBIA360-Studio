@@ -1,0 +1,4 @@
+# I9.7d.3f — Full Studio Regression
+Baseline: I973e ZIP. No firmware changes.
+Initial run: 64 Python pass, 1 fail, 11 skip; 4 C++ core tests pass. Packaging source smoke incorrectly required real SDK despite mocked hardware dependencies. Mock SDK status in source smoke only; frozen self-test still requires SDK. Added device resources to self-test, isolated universal DB, included nine JS suites in runner, tightened SMP_INFO parsing and geometry recheck, fixed standalone package import of sampleio (retaining script compatibility). Added four full 16-zone banks (64 zones, 325632 bytes), exact retrieval.
+Final host regression: see regression_final.log. Desktop tests: see desktop_regression.log. No real SDK/plugin fixtures, Kontakt NKI/NCW fixtures, browser Web MIDI, hardware flash, or Windows EXE validation. Core-only C++ build is not SDK build.

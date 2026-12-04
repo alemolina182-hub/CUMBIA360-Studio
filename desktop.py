@@ -8,13 +8,15 @@ def self_test():
     from native_bridge import status
     import numpy, scipy, soundfile, sounddevice, mido, rtmidi, tkinter
     if status()['mode']!='SDK': raise AssertionError('SDK engine unavailable')
-    for name in ('index.html','vst3.html','presets.html','autosampler.html','ui.mjs','motor/extract.py'):
+    from packaging_assets import REQUIRED
+    for name in REQUIRED:
         if not (ROOT/name).is_file(): raise RuntimeError('Missing resource: '+name)
     with ThreadingHTTPServer(('127.0.0.1',0),Handler) as server:
         thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start()
         try:
-            with urllib.request.urlopen(f'http://127.0.0.1:{server.server_port}/',timeout=5) as r:
-                if r.status!=200 or b'CUMBIA' not in r.read(): raise RuntimeError('Invalid UI')
+            for page in ('index.html','editor.html','universal.html','vst3.html','presets.html','autosampler.html','drum_web/index.html','device_transfer.mjs','drum_web/worker.mjs'):
+                with urllib.request.urlopen(f'http://127.0.0.1:{server.server_port}/{page}',timeout=5) as r:
+                    if r.status!=200 or not r.read(): raise RuntimeError('Invalid resource: '+page)
         finally: server.shutdown();thread.join()
     print(json.dumps({'status':'PASS','sdk':'SDK','ui':'HTTP','dependencies':'imported'}))
 
@@ -29,7 +31,7 @@ def main():
     from server import Handler, ThreadingHTTPServer
     import tkinter as tk
     from tkinter import messagebox
-    root=tk.Tk(); root.title('CUMBIA 360 Studio v0.11.4c'); root.geometry('420x220')
+    root=tk.Tk(); root.title('CUMBIA 360 Studio v0.12.0-dev'); root.geometry('420x220')
     try: server=ThreadingHTTPServer(('127.0.0.1',8765),Handler)
     except OSError as e:
         messagebox.showerror('CUMBIA 360 Studio',f'No se pudo iniciar: {e}'); root.destroy(); return

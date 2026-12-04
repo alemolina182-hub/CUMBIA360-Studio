@@ -1,0 +1,46 @@
+test_layout_and_architecture (test_release114c.Release.test_layout_and_architecture) ... ok
+test_reject_missing_sdk (test_packaging114b.Packaging.test_reject_missing_sdk) ... ok
+test_source_smoke (test_packaging114b.Packaging.test_source_smoke) ... 127.0.0.1 - - [04/Dec/2026 17:41:01] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:01] "GET /editor.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:01] "GET /universal.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:01] "GET /vst3.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:01] "GET /presets.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:01] "GET /autosampler.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:01] "GET /drum_web/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:01] "GET /device_transfer.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:01] "GET /drum_web/worker.mjs HTTP/1.1" 200 -
+ok
+test_namespace (test_source_merge.Merge.test_namespace) ... ok
+test_packaging (test_source_merge.Merge.test_packaging) ... ok
+test_routes (test_source_merge.Merge.test_routes) ... 127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /drum_web/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /drum_web/core.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /drum_web/worker.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /drum_web/portable.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /drum_web/sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /drum_web/manifest.webmanifest HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /drum_web/icon192.png HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /drum_web/icon512.png HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /vst3.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /autosampler.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /editor.html HTTP/1.1" 200 -
+ok
+test_assets (test_unified_gui.GUI.test_assets) ... ok
+test_http (test_unified_gui.GUI.test_http) ... 127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /editor.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /autosampler.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /vst3.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /presets.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /drum_web/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /universal.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /studio.css HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /drum_web/studio.css HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:41:04] "GET /drum_web/sw.js HTTP/1.1" 200 -
+ok
+test_navigation (test_unified_gui.GUI.test_navigation) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 3.684s
+
+OK
+{"status": "PASS", "sdk": "SDK", "ui": "HTTP", "dependencies": "imported"}

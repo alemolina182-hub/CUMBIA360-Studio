@@ -1,0 +1,3 @@
+# I9.7d.3b — Unified Studio GUI
+Six pages share a sticky navigation and NEON CSS. Bank and Device Manager link to existing Workbench sections. Navigation reloads pages; unsaved in-memory edits may be lost. Save/export before switching. No live global device status. Drum offline cache includes its own stylesheet; Studio links require server access. Fixed inherited desktop --extract str() call with multiple invalid arguments. Windows frozen build and browser visual/touch/audio testing not performed. No firmware or audio engine changes.
+Run python server.py, open http://127.0.0.1:8765/. Tests: python test_source_merge.py; python test_unified_gui.py; see gui_validation.log.

@@ -1,0 +1,2 @@
+# I9.7d.3b — Unified Studio GUI
+Six pages share NEON navigation and styling. Bank and device links target the existing Workbench sections, not new hardware APIs. Page changes reload the page; save/export edits before navigating. No live device status in the common header. Existing engines unchanged. Corrected inherited malformed desktop extraction path. CSS packaged for future Windows build. Browser rendering, offline installation, native plugins and physical transfer remain unverified.

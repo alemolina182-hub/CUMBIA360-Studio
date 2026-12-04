@@ -1,6 +1,7 @@
 """Validate a portable Windows distribution without confusing source checks with EXE tests."""
 import argparse, hashlib, json, os, platform, struct, subprocess
 from pathlib import Path
+from packaging_assets import REQUIRED
 
 def pe_x64(path):
     with path.open('rb') as f:
@@ -11,7 +12,7 @@ def pe_x64(path):
 def validate(root, execute=False):
     root=Path(root).resolve(); exe=root/'CUMBIA360Studio.exe'; native=root/'_internal/native/c360_native.exe'
     for p in (exe,native): pe_x64(p)
-    for name in ('index.html','vst3.html','presets.html','autosampler.html','ui.mjs','motor/extract.py'):
+    for name in REQUIRED:
         if not (root/'_internal'/name).is_file(): raise ValueError('Missing resource: '+name)
     report={'architecture':'x64','sha256':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in (exe,native)},'runtime':'NOT_RUN'}
     if execute:

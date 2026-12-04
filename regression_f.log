@@ -1,0 +1,177 @@
+RUN cmake -S native -B native/build -DC360_VST3_SDK=
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /mnt/data/I973f/native/build
+RUN cmake --build native/build --config Release
+[ 12%] Building CXX object CMakeFiles/c360_native.dir/main.cpp.o
+[ 25%] Linking CXX executable c360_native
+[ 25%] Built target c360_native
+[ 37%] Building CXX object CMakeFiles/test_lifecycle.dir/test_lifecycle.cpp.o
+[ 50%] Linking CXX executable test_lifecycle
+[ 50%] Built target test_lifecycle
+[ 62%] Building CXX object CMakeFiles/test_midi.dir/test_midi.cpp.o
+[ 75%] Linking CXX executable test_midi
+[ 75%] Built target test_midi
+[ 87%] Building CXX object CMakeFiles/test_render.dir/test_render.cpp.o
+[100%] Linking CXX executable test_render
+[100%] Built target test_render
+RUN ctest --test-dir native/build -C Release --output-on-failure
+Internal ctest changing into directory: /mnt/data/I973f/native/build
+Test project /mnt/data/I973f/native/build
+    Start 1: protocol
+1/4 Test #1: protocol .........................   Passed    0.00 sec
+    Start 2: lifecycle_mock
+2/4 Test #2: lifecycle_mock ...................   Passed    0.00 sec
+    Start 3: midi_schedule
+3/4 Test #3: midi_schedule ....................   Passed    0.00 sec
+    Start 4: reference_render
+4/4 Test #4: reference_render .................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   0.02 sec
+RUN /opt/pyvenv/bin/python -m unittest discover -v
+test_capture_compare_export_resume (test_articulation.TestLayers.test_capture_compare_export_resume) ... ok
+test_controls_cleanup (test_articulation.TestLayers.test_controls_cleanup) ... ok
+test_incomplete (test_articulation.TestLayers.test_incomplete) ... ok
+test_invalid (test_articulation.TestLayers.test_invalid) ... ok
+test_errors (test_audio_capture.Test.test_errors) ... ok
+test_limit (test_audio_capture.Test.test_limit) ... ok
+test_pcm (test_audio_capture.Test.test_pcm) ... ok
+test_binary (test_autoloop.TestLoop.test_binary) ... ok
+test_oneshot (test_autoloop.TestLoop.test_oneshot) ... ok
+test_percussion (test_autoloop.TestLoop.test_percussion) ... ok
+test_short (test_autoloop.TestLoop.test_short) ... ok
+test_sustain (test_autoloop.TestLoop.test_sustain) ... ok
+test_interrupt (test_autosampler.Test.test_interrupt) ... ok
+test_invalid (test_autosampler.Test.test_invalid) ... ok
+test_schedule (test_autosampler.Test.test_schedule) ... ok
+test_roundtrip (test_bank.LegacyFixtureTest.test_roundtrip) ... skipped 'Private fixtures not supplied'
+test_capture_to_worker (test_drum_pipeline.Pipeline.test_capture_to_worker) ... ok
+test_edit (test_editor112b.Editor.test_edit) ... skipped 'fixture missing'
+test_jobs (test_gui_api.GuiTest.test_jobs) ... ok
+test_layers (test_gui_api.GuiTest.test_layers) ... ok
+test_paths (test_gui_api.GuiTest.test_paths) ... ok
+test_roundtrip (test_integration.LegacyFixtureTest.test_roundtrip) ... skipped 'Private fixtures not supplied'
+test_export (test_integration087.TestExport.test_export) ... ok
+test_invalid (test_lifecycle_bridge.ProbeTests.test_invalid) ... ok
+test_protocol (test_lifecycle_bridge.ProbeTests.test_protocol) ... ok
+test_unlisted (test_lifecycle_bridge.ProbeTests.test_unlisted) ... ok
+test_valid (test_lifecycle_bridge.ProbeTests.test_valid) ... ok
+test_native (test_midi_events.MidiTests.test_native) ... ok
+test_overlap (test_midi_events.MidiTests.test_overlap) ... ok
+test_timeline (test_midi_events.MidiTests.test_timeline) ... ok
+test_invalid (test_multi.Test.test_invalid) ... ok
+test_template (test_multi.Test.test_template) ... skipped 'Provide ConvertWithMoss NKM template'
+test_incomplete (test_multisampling.Test.test_incomplete) ... ok
+test_retry_resume_mapping (test_multisampling.Test.test_retry_resume_mapping) ... ok
+test_core (test_native_bridge.NativeTests.test_core) ... ok
+test_crash (test_native_bridge.NativeTests.test_crash) ... ok
+test_no_sdk (test_native_bridge.NativeTests.test_no_sdk) ... ok
+test_timeout (test_native_bridge.NativeTests.test_timeout) ... ok
+test_unlisted (test_native_bridge.NativeTests.test_unlisted) ... ok
+test_layers_resume_export (test_offline.OfflineTest.test_layers_resume_export) ... ok
+test_unsupported (test_offline.OfflineTest.test_unsupported) ... ok
+test_reject_missing_sdk (test_packaging114b.Packaging.test_reject_missing_sdk) ... ok
+test_source_smoke (test_packaging114b.Packaging.test_source_smoke) ... FAIL
+test_render (test_plugin111.RealPlugin.test_render) ... skipped 'JX10 fixture unavailable'
+test_unlisted (test_plugin111.RealPlugin.test_unlisted) ... skipped 'JX10 fixture unavailable'
+test_capture_export_resume (test_plugin_capture113.Capture.test_capture_export_resume) ... skipped 'fixture missing'
+test_roundtrip (test_portable.LegacyFixtureTest.test_roundtrip) ... skipped 'Private fixtures not supplied'
+test_invalid (test_presets.Presets.test_invalid) ... ok
+test_offline_job (test_presets.Presets.test_offline_job) ... ok
+test_preset (test_presets.Presets.test_preset) ... ok
+test_storage (test_presets.Presets.test_storage) ... ok
+test_corruption_resume_export (test_regression089.Regression.test_corruption_resume_export) ... ok
+test_layout_and_architecture (test_release114c.Release.test_layout_and_architecture) ... ok
+test_expression (test_render_audio.RenderTest.test_expression) ... ok
+test_invalid (test_render_audio.RenderTest.test_invalid) ... ok
+test_wav (test_render_audio.RenderTest.test_wav) ... ok
+test_plugin (test_sdk_real.RealSDK.test_plugin) ... skipped 'Requires compiled official example'
+test_export (test_smart108.Smart108.test_export) ... ok
+test_namespace (test_source_merge.Merge.test_namespace) ... ok
+test_packaging (test_source_merge.Merge.test_packaging) ... ok
+test_routes (test_source_merge.Merge.test_routes) ... 127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /drum_web/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /drum_web/core.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /drum_web/worker.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /drum_web/portable.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /drum_web/sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /drum_web/manifest.webmanifest HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /drum_web/icon192.png HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /drum_web/icon512.png HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /vst3.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /autosampler.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /editor.html HTTP/1.1" 200 -
+ok
+test_roundtrip (test_state112.State.test_roundtrip) ... skipped 'fixture missing'
+test_padding (test_trimming.TestTrim.test_padding) ... ok
+test_session (test_trimming.TestTrim.test_session) ... ok
+test_silence (test_trimming.TestTrim.test_silence) ... ok
+test_slow_attack (test_trimming.TestTrim.test_slow_attack) ... ok
+test_sustain (test_trimming.TestTrim.test_sustain) ... ok
+test_assets (test_unified_gui.GUI.test_assets) ... ok
+test_http (test_unified_gui.GUI.test_http) ... 127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /editor.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /autosampler.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /vst3.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /presets.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /drum_web/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /universal.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /studio.css HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /drum_web/studio.css HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:30:53] "GET /drum_web/sw.js HTTP/1.1" 200 -
+ok
+test_navigation (test_unified_gui.GUI.test_navigation) ... ok
+test_capacity_and_persistence (test_universal_bank.Universal.test_capacity_and_persistence) ... ok
+test_invalid (test_universal_bank.Universal.test_invalid) ... ok
+test_bundle_and_file (test_vstscan.Scanner.test_bundle_and_file) ... ok
+test_invalid_metadata (test_vstscan.Scanner.test_invalid_metadata) ... ok
+test_missing (test_vstscan.Scanner.test_missing) ... ok
+test_unsupported_platform_no_preset (test_window112c.Window.test_unsupported_platform_no_preset) ... skipped 'Linux SDK fixture required'
+
+======================================================================
+FAIL: test_source_smoke (test_packaging114b.Packaging.test_source_smoke)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/I973f/test_packaging114b.py", line 9, in test_source_smoke
+    desktop.self_test()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/mnt/data/I973f/desktop.py", line 10, in self_test
+    if status()['mode']!='SDK': raise AssertionError('SDK engine unavailable')
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: SDK engine unavailable
+
+----------------------------------------------------------------------
+Ran 76 tests in 6.400s
+
+FAILED (failures=1, skipped=11)
+PASS: SFZ FLAC, velocity, note names, DSPRESET WAV, DSLIBRARY ZIP, loops, CRC, traversal rejection
+PASS: synthetic SF2 preset, global velocity, PCM, loop, CRC, ADPCM
+11026 [60, 66]
+11025 [57]
+81408 [60, 66]
+81408 [60, 66]
+11228 [60, 66]
+11026 [60, 66]
+11228 [60, 66]
+Traceback (most recent call last):
+  File "/mnt/data/I973f/run_regression.py", line 39, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/mnt/data/I973f/run_regression.py", line 18, in main
+    run(sys.executable,'-m','unittest','discover','-v')
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/I973f/run_regression.py", line 11, in run
+    print('RUN',*cmd,flush=True);subprocess.run(cmd,cwd=ROOT,env=env,check=True)
+                                 ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '('/opt/pyvenv/bin/python', '-m', 'unittest', 'discover', '-v')' returned non-zero exit status 1.

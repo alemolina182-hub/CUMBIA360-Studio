@@ -1,0 +1,42 @@
+RUN test_import.py
+PASS 22050_1.wav 2205
+PASS 22050_2.wav 2205
+PASS 44100_1.wav 2205
+PASS 44100_2.wav 2205
+PASS 48000_1.wav 2205
+PASS 48000_2.wav 2205
+PASS 96000_1.wav 2205
+PASS 96000_2.wav 2205
+PASS bank order, CRC, trim/normalize 8824
+PASS invalid zone count
+PASS invalid zone count
+PASS invalid WAV
+exit=0
+RUN test_hq.py
+PASS alias rejection 44100 -91.69 dB
+PASS alias rejection 48000 -93.81 dB
+PASS alias rejection 96000 -93.85 dB
+PASS reject audible overflow
+PASS bank and both preview WAVs
+PASS quiet tail optimization and no unnecessary trimming
+exit=0
+RUN test_editor.py
+PASS real waveform
+PASS markers gain fades
+PASS clipping detection
+PASS budget and reorder
+PASS project roundtrip
+PASS PCM and ADPCM previews
+PASS bank export CRC
+PASS invalid marker rejection
+PASS zone limit
+exit=0
+RUN test_portable_gui.py
+PASS portable recovery without originals
+PASS GUI launch, waveform, edit, reorder, zoom
+exit=0
+RUN test_professional.py
+PASS float headroom, undo/redo
+PASS transactional edit, API preview and budget
+PASS GUI fade, undo/redo, real Tk marker events
+exit=0

@@ -6,7 +6,7 @@ ROOT=Path(__file__).resolve().parent
 def main():
  p=argparse.ArgumentParser();p.add_argument('--fixtures',type=Path);p.add_argument('--sdk',type=Path);a=p.parse_args()
  with tempfile.TemporaryDirectory() as t:
-  env=os.environ.copy();env['C360_LIBRARY']=str(Path(t)/'library.db');env['C360_SESSIONS']=str(Path(t)/'sessions');env['C360_PRESETS']=str(Path(t)/'presets.db')
+  env=os.environ.copy();env['C360_LIBRARY']=str(Path(t)/'library.db');env['C360_SESSIONS']=str(Path(t)/'sessions');env['C360_PRESETS']=str(Path(t)/'presets.db');env['C360_UNIVERSAL_DB']=str(Path(t)/'universal.db')
   def run(*cmd):
    print('RUN',*cmd,flush=True);subprocess.run(cmd,cwd=ROOT,env=env,check=True)
   if a.fixtures:
@@ -17,7 +17,9 @@ def main():
   run('cmake','--build','native/build','--config','Release');run('ctest','--test-dir','native/build','-C','Release','--output-on-failure')
   run(sys.executable,'-m','unittest','discover','-v')
   for f in sorted(ROOT.glob('*.mjs')):run('node','--check',f.name)
-  for f in ('test.mjs','test_batch.mjs','test_editor.mjs','test_polish.mjs'):run('node',f)
+  for f in ('test.mjs','test_batch.mjs','test_editor.mjs','test_polish.mjs','test_device_transfer.mjs'):run('node',f)
+  for f in ('test.mjs','test_full.mjs','test_hardening.mjs','test_performance.mjs'):
+   subprocess.run(['node',f],cwd=ROOT/'drum_web',env=env,check=True)
   if a.fixtures:
    run(sys.executable,'test_workbench.py',env['C360_TEST_FIXTURES'])
    # Refuse to use an already running server or its library.

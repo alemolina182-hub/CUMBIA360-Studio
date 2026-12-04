@@ -1,0 +1,9 @@
+PASS 22050 PCM max error 0 header/data/decoded identical
+PASS 44100 PCM max error 0 header/data/decoded identical
+PASS 48000 PCM max error 0 header/data/decoded identical
+PASS 96000 PCM max error 0 header/data/decoded identical
+PASS invalid WAV, capacity, CRC32
+PASS 16 zones, limit, edit, CRC, portable roundtrip, PCM/ADPCM preview, waveform 17545 bytes
+PASS Python reads JS project and writes deflated project
+PASS 16 zones, limit, edit, CRC, portable roundtrip, PCM/ADPCM preview, waveform 17545 bytes
+PASS Python deflated project read

@@ -1,0 +1,87 @@
+test_namespace (test_source_merge.Merge.test_namespace) ... ok
+test_packaging (test_source_merge.Merge.test_packaging) ... ok
+test_routes (test_source_merge.Merge.test_routes) ... 127.0.0.1 - - [04/Dec/2026 16:14:53] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:14:53] "GET /drum_web/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:14:53] "GET /drum_web/core.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:14:53] "GET /drum_web/worker.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:14:53] "GET /drum_web/portable.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:14:53] "GET /drum_web/sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:14:53] "GET /drum_web/manifest.webmanifest HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:14:53] "GET /drum_web/icon192.png HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:14:53] "GET /drum_web/icon512.png HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:14:53] "GET /vst3.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:14:53] "GET /autosampler.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:14:53] "GET /editor.html HTTP/1.1" 200 -
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 3.904s
+
+OK
+PASS batch continuation, multiple presets, cancellation
+Editor: loop, predictor, rename, immutable original, invalid input PASS
+Preferences and crossfade PASS
+PASS 22050 PCM max error 0 header/data/decoded identical
+PASS 44100 PCM max error 0 header/data/decoded identical
+PASS 48000 PCM max error 0 header/data/decoded identical
+PASS 96000 PCM max error 0 header/data/decoded identical
+PASS invalid WAV, capacity, CRC32
+PASS 16 zones, limit, edit, CRC, portable roundtrip, PCM/ADPCM preview, waveform 17545 bytes
+PASS Python deflated project read
+PASS undo/redo, invalid index/edit, branch invalidation, truncated WAV
+PASS stereo PCM 8
+PASS stereo PCM 16
+PASS stereo PCM 24
+PASS stereo PCM 32
+PASS exact capacity and overflow; encode ms 28.63
+PASS viewport cache and history {"historyBytes":26504,"undo":100,"redo":0}
+test_roundtrip (test_bank.LegacyFixtureTest.test_roundtrip) ... skipped 'Private fixtures not supplied'
+test_roundtrip (test_portable.LegacyFixtureTest.test_roundtrip) ... skipped 'Private fixtures not supplied'
+test_roundtrip (test_integration.LegacyFixtureTest.test_roundtrip) ... skipped 'Private fixtures not supplied'
+test_namespace (test_source_merge.Merge.test_namespace) ... ok
+test_packaging (test_source_merge.Merge.test_packaging) ... ok
+test_routes (test_source_merge.Merge.test_routes) ... 127.0.0.1 - - [04/Dec/2026 16:15:22] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:15:22] "GET /drum_web/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:15:22] "GET /drum_web/core.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:15:22] "GET /drum_web/worker.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:15:22] "GET /drum_web/portable.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:15:22] "GET /drum_web/sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:15:22] "GET /drum_web/manifest.webmanifest HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:15:22] "GET /drum_web/icon192.png HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:15:22] "GET /drum_web/icon512.png HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:15:22] "GET /vst3.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:15:22] "GET /autosampler.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 16:15:22] "GET /editor.html HTTP/1.1" 200 -
+ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.874s
+
+OK (skipped=3)
+PASS 22050_1.wav 2205
+PASS 22050_2.wav 2205
+PASS 44100_1.wav 2205
+PASS 44100_2.wav 2205
+PASS 48000_1.wav 2205
+PASS 48000_2.wav 2205
+PASS 96000_1.wav 2205
+PASS 96000_2.wav 2205
+PASS bank order, CRC, trim/normalize 8824
+PASS invalid zone count
+PASS invalid zone count
+PASS invalid WAV
+PASS alias rejection 44100 -91.69 dB
+PASS alias rejection 48000 -93.81 dB
+PASS alias rejection 96000 -93.85 dB
+PASS reject audible overflow
+PASS bank and both preview WAVs
+PASS quiet tail optimization and no unnecessary trimming
+PASS real waveform
+PASS markers gain fades
+PASS clipping detection
+PASS budget and reorder
+PASS project roundtrip
+PASS PCM and ADPCM previews
+PASS bank export CRC
+PASS invalid marker rejection
+PASS zone limit
