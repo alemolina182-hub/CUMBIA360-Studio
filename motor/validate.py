@@ -1,6 +1,9 @@
 import struct,zlib,sys
 from pathlib import Path
-import sampleio as s
+if __package__:
+    from . import sampleio as s
+else:
+    import sampleio as s
 
 def require(ok):
     if not ok: raise ValueError("Instrumento C360 inválido")
